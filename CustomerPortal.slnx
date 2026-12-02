@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Customer.Api/Customer.Api.csproj" />
+  <Project Path="CustomerProcessor.Function/CustomerProcessor.Function.csproj" />
+  <Project Path="Notification.Api/Notification.Api.csproj" />
+</Solution>

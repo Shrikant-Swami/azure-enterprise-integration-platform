@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "CustomerProcessor.Function": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7089",
+      "launchBrowser": false
+    }
+  }
+}
