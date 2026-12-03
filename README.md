@@ -223,6 +223,28 @@ Azure ACR repositories after acr-push.
 
 
 
+## 🛠️ Azure Container Apps Deployment
+
+## acr-container-app
+
+Azure container-app customer-api
+![Azure container-app](docs/screenshots/customer-api-container-app-created.png)
+
+
+## acr-container-app
+
+Azure container-app customer-api | notification-api
+![Azure container-app](docs/screenshots/notification-api-container-app-created.png)
+
+## Azure customer-api-cloud-swagger
+
+Azure   customer-api cloud
+![Azure container-app](docs/screenshots/customer-api-cloud-swagger.png)
+
+## Azure notification-api-cloud-swagger
+
+Azure  notification-api-cloud
+![Azure container-app](docs/screenshots/notification-api-cloud-swagger.png)
 
 
 ---
