@@ -16,5 +16,5 @@ if (!string.IsNullOrEmpty(Environment.GetEnvironmentVariable("APPLICATIONINSIGHT
         .UseFunctionsWorkerDefaults()
         .UseAzureMonitorExporter();
 }
-
+builder.Services.AddHttpClient();
 builder.Build().Run();
