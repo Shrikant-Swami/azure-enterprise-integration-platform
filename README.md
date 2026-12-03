@@ -183,23 +183,23 @@ Notification records created from Azure Function event processing.
 ## Docker Compose Build
 
 Successfully built Customer API and Notification API Docker images.
-![Docker Build](docker-compose-build-success.png)
+![Docker Build](docs/screenshots/docker-compose-build-success.png)
 
 
 ## Docker Compose created
 
 Successfully created Customer API and Notification API Docker images.
-![Docker created](docker-images-created.png)
+![Docker created](docs/screenshots/docker-images-created.png)
 
 ## Docker Compose running
 
 Successfully running Customer API and Notification API Docker images.
-![Docker running](docker-compose-running.png)
+![Docker running](docs/screenshots/docker-compose-running.png)
 
 ## Docker containers running
 
 Successfully running Customer API and Notification API Docker containers.
-![Docker containers running](docker-containers-running.png)
+![Docker containers running](docs/screenshots/docker-containers-running.png)
 
 
 
