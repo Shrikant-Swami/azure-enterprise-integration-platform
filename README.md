@@ -201,6 +201,28 @@ Successfully running Customer API and Notification API Docker images.
 Successfully running Customer API and Notification API Docker containers.
 ![Docker containers running](docs/screenshots/docker-containers-running.png)
 
+## Azure ACR tagging
+
+Azure ACR tagging Customer API and Notification API.
+![Azure ACR tagging](docs/screenshots/docker-image-tagging.png)
+
+## acr-push-success
+
+Azure ACR tagging acr-push.
+![Azure ACR tagging](docs/screenshots/acr-push-success.png)
+
+## acr-api-repositories 1
+
+Azure ACR repositories after acr-push.
+![Azure ACR repo](docs/screenshots/acr-repositories.png)
+
+## acr-api-repositories 2
+
+Azure ACR repositories after acr-push.
+![Azure ACR repo](docs/screenshots/acr-repositories1.png)
+
+
+
 
 
 ---
