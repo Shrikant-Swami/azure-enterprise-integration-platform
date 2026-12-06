@@ -8,7 +8,9 @@ using Customer.Api.Services.Interfaces;
 using Customer.Api.Validators;
 using FluentValidation;
 using FluentValidation.AspNetCore;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Identity.Web;
 using Serilog;
 
 
@@ -21,8 +23,33 @@ builder.Services.AddControllers();
 builder.Services.AddFluentValidationAutoValidation();
 
 builder.Services.AddValidatorsFromAssemblyContaining<CreateCustomerValidator>();
+builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme).AddMicrosoftIdentityWebApi(builder.Configuration.GetSection("AzureAd"));
+builder.Services.Configure<JwtBearerOptions>(
+JwtBearerDefaults.AuthenticationScheme,
+options =>
+{
+    options.Events = new JwtBearerEvents
+    {
+        OnAuthenticationFailed = context =>
+        {
+            Console.WriteLine(
+            context.Exception.Message);
 
-builder.Services.AddHealthChecks().AddNpgSql( builder.Configuration.GetConnectionString("DefaultConnection")!);
+            return Task.CompletedTask;
+        },
+
+        OnTokenValidated = context =>
+        {
+            Console.WriteLine(
+            "TOKEN VALIDATED");
+
+            return Task.CompletedTask;
+        }
+    };
+});
+
+
+builder.Services.AddHealthChecks().AddNpgSql(builder.Configuration.GetConnectionString("DefaultConnection")!);
 builder.Services.AddEndpointsApiExplorer();
 
 builder.Services.AddSwaggerGen();
@@ -47,11 +74,11 @@ var app = builder.Build();
 app.UseSwagger();
 app.UseSwaggerUI();
 
-//app.UseAuthorization();
 app.UseHttpsRedirection();
 app.MapHealthChecks("/health");
 app.UseMiddleware<GlobalExceptionMiddleware>();
-
+app.UseAuthentication();
+app.UseAuthorization();
 app.MapControllers();
 
 app.Run();

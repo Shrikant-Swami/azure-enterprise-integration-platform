@@ -268,6 +268,20 @@ apim-gateway-routing-success.png
 Azure APIM
 ![Azure APIM](docs/screenshots/apim-gateway-routing-success.png) 
 
+## Microsoft Entra ID Authentication-App Registration
+![Azure Entra App Registration](docs/screenshots/entra-app-registration-created.png) 
+
+ 
+## Microsoft Entra ID Authentication-scope
+![Azure Entra entra-api-scope-created](docs/screenshots/entra-api-scope-created.png) 
+
+## Microsoft Entra ID Authentication api token validation
+![Azure Entra entra-api-token](docs/screenshots/token.png) 
+![Azure Entra entra-api-valdation](docs/screenshots/tokenvalidated.png)
+
+
+## Microsoft Entra ID oauth2 authentication and secured azure container app endpoints
+![Azure Entra entra-oauth2 authentication](docs/screenshots/jwt-auth-azure-success.png) 
 
 ---
 
