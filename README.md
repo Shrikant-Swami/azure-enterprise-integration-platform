@@ -247,6 +247,28 @@ Azure  notification-api-cloud
 ![Azure container-app](docs/screenshots/notification-api-cloud-swagger.png)
 
 
+## Azure APIM created
+Azure APIM
+![Azure APIM](docs/screenshots/apim-created.png)
+
+
+## Azure APIM apim-customer-api-import
+Azure APIM
+![Azure APIM](docs/screenshots/apim-customer-api-import.png)
+
+
+## Azure APIM acr-image-versioning V2
+Azure APIM
+![Azure APIM](docs/screenshots/acr-image-versioning.png) 
+![Azure APIM](docs/screenshots/container-app-health-success.png) 
+
+apim-gateway-routing-success.png
+
+## Azure APIM apim-gateway-routing-success  V2
+Azure APIM
+![Azure APIM](docs/screenshots/apim-gateway-routing-success.png) 
+
+
 ---
 
 ## 📂 Solution Structure
